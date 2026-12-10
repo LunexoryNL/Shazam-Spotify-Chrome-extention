@@ -8,15 +8,15 @@ An unofficial, Spotify-focused redesign of the Shazam browser extension. Recogni
 
 These are real screenshots from the supplied Imgur album. The settings capture shows the version label from that original screenshot (v2.8.6).
 
-![Shazam × Spotify home screen with recent recognitions](docs/images/preview-home.png)
+![Shazam × Spotify home screen with recent recognitions](https://i.imgur.com/gGoA0jC.png)
 
-![Shazam listening screen with green Shazam rings and audio waveforms](docs/images/preview-listening.png)
+![Shazam listening screen with green Shazam rings and audio waveforms](https://i.imgur.com/ST5htTD.png)
 
-![Recognized track screen with album art and audio bars](docs/images/preview-recognition.png)
+![Recognized track screen with album art and audio bars](https://i.imgur.com/KvTSV4N.png)
 
 | History | Settings |
 | --- | --- |
-| ![Recognition history screen](docs/images/preview-history.png) | ![Extension settings screen](docs/images/preview-settings.png) |
+| ![Recognition history screen](https://i.imgur.com/5hrmBOr.png) | ![Extension settings screen](https://i.imgur.com/VOOFgpZ.png) |
 
 [Original screenshot album on Imgur](https://imgur.com/a/KE9xZGg).
 
