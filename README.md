@@ -3,6 +3,14 @@
 A local Windows patch that keeps Shazam's existing recognition engine and
 history storage while replacing its popup with a Spotify-focused interface.
 
+## Preview
+
+![Custom illustration of the redesigned Shazam and Spotify popup](docs/images/readme-hero.svg)
+
+![Custom interface mockups of the history and settings screens](docs/images/readme-screens.svg)
+
+*These are original interface illustrations, not screenshots of a live Shazam or Spotify account.*
+
 **Patch release:** 1.1
 
 The patch is applied locally to an installed copy of the official Shazam
@@ -30,36 +38,34 @@ track to a Spotify account or adding it to a playlist, are not shown.
 ## Requirements
 
 - Windows and Google Chrome.
-- The official Shazam extension, version 2.7.0, installed in Chrome.
+- A ready-to-load `Shazam-Spotify` extension folder supplied in the release ZIP.
 - Spotify desktop installed if you want to open songs in the desktop app.
 - No administrator access, API key, account, or additional browser permissions
-  are required by this patch.
+  are required.
 
-## New installation
+## Install from the GitHub release (Windows)
 
-1. Download this repository using **Code → Download ZIP** (or clone it using
-   the URL shown on its GitHub page).
-2. Extract the ZIP, if applicable, into a folder you plan to keep in place.
-   The generated extension uses files from that folder.
-3. Install the official Shazam extension from the
-   [Chrome Web Store](https://chromewebstore.google.com/detail/mmioliijnhnoblpgimnlajmefafdfilb)
-   if it is not already installed.
-4. Run `Install.cmd`. The installer will find a Chrome profile automatically
-   when possible. If it finds multiple copies, choose the correct profile. If
-   it cannot find Shazam, paste the path to the folder containing its
-   `manifest.json`.
-5. The installer creates a `Shazam-Spotify` folder beside the scripts. It
-   copies the local Shazam installation there and applies the patch; it does
-   not modify the original installation.
-6. In Chrome, open `chrome://extensions`, enable **Developer mode**, select
-   **Load unpacked**, and choose the generated `Shazam-Spotify` folder.
-7. Pin the new extension from Chrome's Extensions menu. Start recognition with
-   the Shazam button, then choose **Open in Spotify**. Chrome may ask you to
+> These quick-install steps apply to a **prebuilt release ZIP** containing a
+> `Shazam-Spotify` folder with a `manifest.json` file. The repository's
+> **Code → Download ZIP** is a source archive, not a ready-to-load extension.
+> If a prebuilt ZIP is not available under **Releases**, this quick install is
+> not available yet.
+
+1. Download the ready-to-load ZIP from the repository's **Releases** section.
+2. Extract it to a folder you want to keep in place.
+3. In Chrome, open `chrome://extensions` and turn on **Developer mode** using
+   the switch in the top-right corner.
+4. Click **Load unpacked** (in Dutch Chrome: **Uitgepakte extensie laden**).
+   This button is available in Developer mode. See Chrome's
+   [official instructions](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked).
+5. Select the extracted `Shazam-Spotify` folder that contains `manifest.json`,
+   not the ZIP file or its outer parent folder.
+6. Pin the extension from Chrome's Extensions menu. Click its Shazam button to
+   recognize a song, then choose **Open in Spotify**. Chrome may ask you to
    confirm opening Spotify.
 
-Keep the generated folder and this project folder in their current locations.
-Chrome loads the unpacked extension from disk and does not update it
-automatically.
+Keep the extracted extension folder in the same location. Chrome loads the
+unpacked extension from disk and does not update it automatically.
 
 ## Updating an existing patch installation
 
@@ -101,7 +107,7 @@ that you no longer need it.
 
 | File | Purpose |
 | --- | --- |
-| `Install.cmd` / `Install.ps1` | Create the patched extension from a local Shazam installation |
+| `Install.cmd` / `Install.ps1` | Optional local source-build tools; not used for a prebuilt release ZIP |
 | `Update.cmd` / `Update.ps1` | Update a supported existing patch installation |
 | `patch.json` | Local-install patch rules |
 | `upgrade.json` | Upgrade patch rules |
