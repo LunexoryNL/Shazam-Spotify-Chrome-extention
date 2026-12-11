@@ -1,5 +1,17 @@
-![Downloads](https://img.shields.io/github/downloads/LunexoryNL/Shazam-Spotify-Chrome-extention/total)
 # Shazam × Spotify Desktop
+
+[![Release](https://img.shields.io/badge/Release-v2.9.2-1DB954?style=flat-square)](https://github.com/LunexoryNL/Shazam-Spotify-Chrome-extention/releases)
+[![Downloads](https://img.shields.io/github/downloads/LunexoryNL/Shazam-Spotify-Chrome-extention/total?style=flat-square&color=1DB954)](https://github.com/LunexoryNL/Shazam-Spotify-Chrome-extention/releases)
+![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)
+![Chrome](https://img.shields.io/badge/Browser-Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Manifest](https://img.shields.io/badge/Manifest-V3-orange?style=flat-square)
+![Spotify](https://img.shields.io/badge/Spotify-Desktop-1DB954?style=flat-square&logo=spotify&logoColor=white)
+
+[![Stars](https://img.shields.io/github/stars/LunexoryNL/Shazam-Spotify-Chrome-extention?style=flat-square&color=yellow)](https://github.com/LunexoryNL/Shazam-Spotify-Chrome-extention/stargazers)
+[![Forks](https://img.shields.io/github/forks/LunexoryNL/Shazam-Spotify-Chrome-extention?style=flat-square)](https://github.com/LunexoryNL/Shazam-Spotify-Chrome-extention/forks)
+[![Issues](https://img.shields.io/github/issues/LunexoryNL/Shazam-Spotify-Chrome-extention?style=flat-square)](https://github.com/LunexoryNL/Shazam-Spotify-Chrome-extention/issues)
+![Last commit](https://img.shields.io/github/last-commit/LunexoryNL/Shazam-Spotify-Chrome-extention?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20NL-blue?style=flat-square)
 
 **Current release: v2.9.2** · Chrome Extension (Manifest V3) · Windows
 
