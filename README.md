@@ -1,3 +1,4 @@
+![Downloads](https://img.shields.io/github/downloads/LunexoryNL/Shazam-Spotify-Chrome-extention/total)
 # Shazam × Spotify Desktop
 
 **Current release: v2.9.2** · Chrome Extension (Manifest V3) · Windows
